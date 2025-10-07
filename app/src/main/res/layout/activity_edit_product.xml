@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="30dp"
+    android:paddingHorizontal="20dp"
+    tools:context=".admin.EditProductActivity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:id="@+id/add_product_topbar"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingVertical="15dp"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:textSize="22sp"
+            android:layout_centerHorizontal="true"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:text="Edit product"/>
+
+
+    </RelativeLayout>
+
+
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="match_parent"
+        android:layout_below="@id/add_product_topbar"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <RelativeLayout
+
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:background="@drawable/bg_image"
+                >
+                <ImageView
+                    android:id="@+id/edit_product_image"
+                    android:layout_width="match_parent"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true"
+                    android:layout_height="match_parent"/>
+
+
+            </RelativeLayout>
+
+
+            <EditText
+                android:id="@+id/edit_product_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="Product name"
+                android:textSize="19sp"
+                android:background="@drawable/bg_gray_rounded"
+                android:paddingVertical="15dp"
+                android:paddingStart="10dp"/>
+
+            <EditText
+                android:id="@+id/edit_product_price"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Product price"
+                android:textSize="19sp"
+                android:background="@drawable/bg_gray_rounded"
+                android:paddingVertical="15dp"
+                android:paddingStart="10dp"/>
+
+
+            <EditText
+                android:id="@+id/edit_product_nb_items"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Number of items"
+                android:textSize="19sp"
+                android:background="@drawable/bg_gray_rounded"
+                android:paddingVertical="15dp"
+                android:paddingStart="10dp"/>
+
+
+            <EditText
+                android:id="@+id/edit_product_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Product description"
+                android:textSize="19sp"
+                android:background="@drawable/bg_gray_rounded"
+                android:paddingVertical="15dp"
+                android:paddingStart="10dp"/>
+
+            <TextView
+                android:id="@+id/edit_product_color"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Product color"
+                android:textSize="19sp"
+                android:background="@drawable/bg_gray_rounded"
+                android:paddingVertical="15dp"
+                android:paddingStart="10dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/edit_product_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save changes"
+                android:textAllCaps="false"
+                android:visibility="visible"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_orange_rounded"
+                android:textColor="@color/white"/>
+
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:visibility="gone"
+                android:indeterminateTint="@color/orange"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/cancel_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                android:textAllCaps="false"
+                android:visibility="visible"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="25dp"
+                android:background="@drawable/bg_orange_stroke"
+                android:textColor="@color/orange"/>
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</RelativeLayout>

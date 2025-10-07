@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="20dp"
+    tools:context=".user.ConfirmOrderActivity">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirm order"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:textSize="24sp"
+        android:textColor="@color/black"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/confirm_order_full_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full name"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+        <EditText
+            android:id="@+id/confirm_order_phone_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone number"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+        <TextView
+            android:id="@+id/confirm_order_wilaya"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Wilaya"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+
+        <EditText
+            android:id="@+id/confirm_order_full_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full address"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+
+        <TextView
+            android:id="@+id/confirm_order_type_of_shipping"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type of shipping"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+
+
+        <EditText
+            android:id="@+id/confirm_order_comment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comment"
+            android:background="@drawable/bg_gray_rounded"
+            android:paddingVertical="13dp"
+            android:textSize="18sp"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="15dp"/>
+
+
+
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/confirm_order_btn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Confirm order"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_orange_rounded"
+        android:textColor="@color/white"
+        android:layout_marginBottom="30dp"/>
+
+</RelativeLayout>

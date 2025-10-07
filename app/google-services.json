@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "347308439412",
+    "project_id": "ecom2-c50e8",
+    "storage_bucket": "ecom2-c50e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347308439412:android:731ba7fd79c058f3cbde21",
+        "android_client_info": {
+          "package_name": "dz.gravendev.kadjiecom2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACqiEEopFpTRsu1ft0aaQuIJwRTFgYsQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

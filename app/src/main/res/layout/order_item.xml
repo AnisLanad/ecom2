@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gray_rounded"
+    android:paddingHorizontal="10dp"
+    android:layout_marginBottom="15dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/order_item_full_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LANAD Anis"
+            android:textSize="22sp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/order_item_type_of_shipping"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="a domicile"
+            android:textSize="22sp"
+            android:layout_alignParentRight="true"
+            android:textColor="@color/black"/>
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/order_item_nb_products"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2 Product"
+            android:textSize="22sp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/order_item_total_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5000 DZD"
+            android:textSize="22sp"
+            android:layout_alignParentRight="true"
+            android:textColor="@color/orange"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/order_item_order_state"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+    android:text="State: Waiting"
+    android:textSize="22sp"
+    android:textColor="@color/black"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/order_item_cancel_btn"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_red_rounded"
+        android:text="Cancel order"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="@color/white"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/order_item_order_canceled"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_rounded_red_stroke"
+        android:text="Order canceled"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="#F44336"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/order_item_confirm_shipping"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_green_rounded"
+        android:text="Confirm shipping"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="@color/white"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/order_item_confirm_order"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_green_rounded"
+        android:text="Confirm order"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="@color/white"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/order_item_shipped"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_blue_rounded"
+        android:text="Order shipped"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="@color/white"/>
+
+
+    <ProgressBar
+        android:id="@+id/order_item_progress_bar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:visibility="gone"
+        android:indeterminateTint="@color/orange"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"/>
+
+
+
+</LinearLayout>
